@@ -1,0 +1,702 @@
+/*
+Theme Name: El Toma Más
+Theme URI: https://example.com
+Author: Your Name
+Author URI: https://example.com
+Description: A custom WordPress theme with Bootstrap 5
+Version: 1.0.1
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: eltomamas
+*/
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+a {
+  color: #888888 !important;
+}
+
+a:hover {
+  color: #2a2a2a !important;
+}
+
+a.header-icons,
+.header-icons a,
+.header-icons i {
+  color: #2a2a2a !important;
+}
+
+.category {
+  display: none;
+}
+
+.category.active {
+  display: block;
+}
+
+.category .page {
+  display: none;
+  width: 100%;
+}
+
+.category .page.active {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.menu-item {
+  cursor: pointer;
+  transition: opacity 0.2s;
+  flex: 1;
+  min-width: 120px;
+}
+
+#navbarNav a,
+#navbarNav .dropdown-item {
+  color: darkslategrey !important;
+}
+
+.menu-item.active span,
+.menu-item span.active {
+  color: #f5c842;
+  border-bottom: 2px solid #f5c842;
+}
+
+.section-title {
+  will-change: transform, opacity;
+}
+
+
+
+@font-face {
+  font-family: "Inter";
+  src: url("Inter/fonts/Inter-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Inter";
+  src: url("Inter/fonts/Inter-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ubuntu";
+  src: url("Ubuntu/Ubuntu-Bold.ttf") format("ttf");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Ubuntu";
+  src: url("Ubuntu/Ubuntu-Regular.ttf") format("ttf");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+/* Your custom styles go here */
+body {
+  font-family: "Ubuntu", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  background-color: #fff !important;
+}
+
+.site-header {
+  background: #333;
+  color: white;
+  padding: 1rem 0;
+  position: relative;
+  z-index: 1050;
+}
+
+.site-footer {
+  padding: 2rem 0;
+  margin-top: 3rem;
+}
+
+.bg-dark-custom {
+  background-color: #4b4d4e !important;
+}
+
+.logo,
+.custom-logo {
+  max-height: 105px;
+  max-width: 105px;
+  padding: 0 0 10px 0;
+}
+
+.site-header,
+.yellow-bg {
+  background-color: #fcbe04;
+}
+
+nav.navbar.navbar-expand-lg.navbar-light {
+  min-height: 100px !important;
+  height: auto;
+}
+
+.black-bg {
+  background: #000 !important;
+
+}
+
+img.img-fluid {
+  cursor: pointer;
+}
+
+
+
+.img-wrapper {
+  overflow: hidden;
+  display: inline-block;
+}
+
+.hover-img {
+  display: block;
+  width: 100%;
+  transition: none;
+  /* GSAP controla todo */
+}
+
+.ubuntu {
+  font-family: "Ubuntu", sans-serif;
+  font-size: 2rem;
+  color: #333;
+  margin-top: 1rem;
+}
+
+.float-left {
+  float: left;
+}
+
+.menu-selector {
+  font-weight: 700;
+  color: #f8f9fa;
+
+}
+
+.menu-selector span {
+  display: inline-block;
+  margin-left: 10px;
+  cursor: pointer;
+}
+
+.menu-selector span.active {
+  border-bottom: 3px solid #333;
+}
+
+
+.menu-item {
+  position: relative;
+  display: inline-block;
+  padding: 10px;
+  min-width: 110px !important;
+}
+
+.menu-item-object-page.nav-item {}
+
+.menu-item img {
+  cursor: pointer;
+  display: block;
+  opacity: 0.5;
+  max-width: 130px;
+  max-height: 100px;
+}
+
+.menu-item:hover img {
+  opacity: 1;
+}
+
+.menu-item span {
+  position: absolute;
+  bottom: -40px;
+  left: 10px;
+  color: white;
+  font-weight: bold;
+}
+
+.menu-item:hover span {
+  bottom: -50px;
+  transition: bottom 0.3s ease;
+}
+
+
+.container-horizontal-scroll {
+  /*width: 4000px;
+  overflow-x: auto;*/
+}
+
+.container-horizontal-scroll>.row {
+  width: 33.33%;
+}
+
+
+.rounded-square {
+  border: 3px solid;
+  border-radius: 10px;
+  padding: 10px;
+  margin-right: 4px;
+  min-width: 30px;
+  display: inline-block;
+}
+
+.rounded-square a {
+  color: #333;
+  text-decoration: none;
+}
+
+.section-title {
+  font-family: "Ubuntu", sans-serif;
+  font-size: 2rem;
+  color: #333;
+  margin-bottom: 1rem;
+  font-weight: bold;
+}
+
+.price {
+  font-weight: 700;
+  font-size: 1.5rem;
+}
+
+.float-right {
+  float: right;
+}
+
+.page-changer .rounded-square {
+  padding: 10px 30px;
+}
+
+.page-changer .rounded-square i,
+.white {
+  color: #fff
+}
+
+.mt-120 {
+  margin-top: 120px;
+}
+
+.bg-bubbles {
+  height: 1438px;
+  background: url("assets/images/BG.png") top center;
+}
+
+.bg-bubbles h4,
+.our-flavors h4 {
+  font-family: "Ubuntu", sans-serif;
+  font-size: 80px;
+  color: #fff;
+  margin-top: 1rem;
+  font-weight: bold;
+}
+
+.bg-bubbles p {
+  font-family: "Ubuntu", sans-serif;
+  font-size: 24px;
+  color: #fff;
+}
+
+.bg-gradient {
+  height: 1200px;
+  background: linear-gradient(180deg, #fcbe04 0%, #f8f9fa 100%);
+}
+
+.bg-blue-gradient {
+  height: 950px;
+  background: #1143A3;
+  background: radial-gradient(circle, rgba(17, 67, 163, 1) 0%, rgba(15, 39, 84, 1) 100%);
+  overflow: hidden;
+}
+
+.our-flavors .col-12.text-center {
+  color: #fff;
+  position: relative;
+}
+
+.our-flavors h4 {
+  position: absolute;
+  top: 36%;
+  margin: 0 auto;
+  left: 21%;
+  text-align: left;
+  line-height: 110px;
+  z-index: 100;
+  font-size: 70px;
+}
+
+.category {
+  position: relative;
+  overflow: hidden;
+  display: none;
+}
+
+.category.active {
+  display: block;
+}
+
+.category .page {
+  position: absolute;
+  width: 100%;
+  top: 0;
+  left: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.charolas-image {
+  max-width: 100%;
+  height: auto;
+  display: block;
+}
+
+.category .page.active {
+  position: relative;
+  opacity: 1;
+  pointer-events: auto;
+}
+
+
+.cinematic-title {
+  font-size: clamp(3rem, 8vw, 8rem);
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  overflow: hidden;
+}
+
+.cinematic-title span {
+  display: inline-block;
+  will-change: transform, opacity, filter;
+}
+
+#preloader {
+  position: fixed;
+  inset: 0;
+  background: #0b0b0b;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 99999;
+}
+
+.preloader-inner {
+  color: white;
+  font-size: 2rem;
+  letter-spacing: 0.2em;
+}
+
+.sub-headline {
+  opacity: 0;
+  transform: translateY(24px);
+  will-change: transform, opacity;
+}
+
+/*** Additional styles for the animation test page
+*/
+
+.scene {
+  position: relative;
+  width: 200px;
+  height: 620px;
+}
+
+.part {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  object-fit: contain;
+}
+
+/* BASE 2 – cuerpo inferior */
+#part-base2 {
+  width: 380px;
+  bottom: 0px;
+  z-index: 1;
+  top: 200px;
+}
+
+/* BASE – cuerpo principal (se superpone encima) */
+#part-base {
+  width: 340px;
+  bottom: 10px;
+  z-index: 2;
+  top: -120px;
+}
+
+/* TOP – logo / tapa */
+#part-top {
+  width: 400px;
+  top: -150px;
+  z-index: 3;
+}
+
+/* Partícula de brillo */
+/* .sparkle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background: #fff;
+  pointer-events: none;
+  opacity: 0;
+} */
+
+/* Texto final */
+#tagline {
+  position: absolute;
+  bottom: -60px;
+  left: 50%;
+  transform: translateX(-50%);
+  color: #f5c842;
+  font-size: 18px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  opacity: 0;
+  white-space: nowrap;
+  font-family: 'Georgia', serif;
+  text-shadow: 0 0 20px #f5c84288;
+}
+
+/* Glow de fondo */
+.glow {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  background: radial-gradient(circle, #ff6a0055 0%, transparent 70%);
+  left: 50%;
+  bottom: 200px;
+  transform: translateX(-50%);
+  z-index: 0;
+  opacity: 0;
+  pointer-events: none;
+}
+
+/* Botón de replay */
+#replay {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  background: #f5c842;
+  color: #000;
+  border: none;
+  padding: 10px 22px;
+  font-size: 14px;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  cursor: pointer;
+  border-radius: 4px;
+  opacity: 0;
+  font-weight: bold;
+}
+
+.sparkle {
+  position: absolute;
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  pointer-events: none;
+  background: radial-gradient(circle, #fff 0%, #ffd700 60%, transparent 70%);
+  will-change: transform, opacity;
+}
+
+.scroll-anim {
+  height: 300vh;
+  /* gives scroll room */
+}
+
+#hero-canvas {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  height: 100vh;
+}
+
+#content {
+  margin-bottom: -1px;
+}
+
+.menu-selector .menu-item span {
+  position: relative;
+  bottom: 0px;
+
+}
+
+
+
+.pt-100 {
+  padding-top: 100px !important;
+}
+
+.pt-150 {
+  padding-top: 150px;
+}
+
+
+
+.site-footer {
+  background-color: #333 !important;
+}
+
+.site-footer a {
+  color: #aaaaaa !important;
+  text-decoration: none;
+  transition: color 0.2s ease;
+}
+
+.site-footer a:hover {
+  color: #888888;
+}
+
+.footer .middle-column {
+  margin-left: 20px;
+}
+
+/* Geometric Overlay Hover Effects */
+.hover-geom-wrapper {
+  position: relative;
+  overflow: hidden;
+  display: block;
+}
+
+.hover-geom-wrapper img {
+  display: block;
+  width: 100%;
+}
+
+.geom-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.geom-shape {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+.circle-1,
+.circle-2 {
+  width: 150%;
+  padding-bottom: 150%;
+  border-radius: 50%;
+}
+
+.circle-1 {
+  background: rgba(252, 190, 4, 0.6);
+  /* Yellow */
+}
+
+.circle-2 {
+  background: rgba(255, 209, 4, 0.6);
+  /* Blue */
+}
+
+.rect-1 {
+  width: 80%;
+  height: 80%;
+  border: 2px solid #fff;
+}
+
+/* Custom Instagram Section Styles */
+.custom-insta-section #sb_instagram {
+  width: 100%;
+  padding: 0;
+  margin: 0;
+}
+
+.custom-insta-section #sbi_images {
+  display: flex !important;
+  flex-wrap: wrap;
+  padding: 0 !important;
+  margin: 0 -15px !important;
+  /* To match row padding */
+}
+
+.custom-insta-section .sbi_item {
+  width: 24% !important;
+  /* Force 4 columns */
+  padding: 0 15px !important;
+  border-radius: 12px;
+  overflow: hidden;
+  transition: transform 0.3s ease;
+}
+
+.custom-insta-section .sbi_item img {
+  border-radius: 12px;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+#sb_instagram.sbi_col_4 #sbi_images,
+#sb_instagram.sbi_col_4.sbi_disable_mobile #sbi_images {
+  gap: 0;
+}
+
+.assembly-section {
+  margin-top: 120px;
+}
+
+.related.products>h2 {
+  margin-left: 20px;
+  display: inline;
+  bottom: 56%;
+  position: absolute;
+}
+
+a,
+#navbarNav a,
+a[href*='cart'].btn.ms-1.header-icons {
+  color: #2a2a2a !important;
+}
+
+#navbarNav a {
+  color: darkslategray;
+}
+
+@media (min-width: 768px) {
+  .menu-selector .menu-item span {
+    position: relative;
+    bottom: 0px;
+
+  }
+
+  .our-flavors h4 {
+    font-size: 170px;
+  }
+
+  .scene {
+    width: 420px;
+  }
+
+  .mt-md-10 {
+    margin-top: 100px;
+  }
+
+  .bg-blue-gradient {
+    height: 1200px;
+  }
+
+  .bg-bubbles h4 {
+    font-size: 130px;
+  }
+
+  .custom-insta-section .sbi_item:nth-child(odd) {
+    margin-top: 100px;
+    /* Replicating mt-md-10 */
+  }
+}
