@@ -15,8 +15,6 @@ get_header(); ?>
                 const data = new FormData(form);
 
                 try {
-                    console.log(data)
-                    console.log("<?php echo get_template_directory_uri(); ?>/contact_form.php")
                     const res = await fetch("<?php echo get_template_directory_uri(); ?>/contact_form.php", {
                         method: "POST",
                         headers: {

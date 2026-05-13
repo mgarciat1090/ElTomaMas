@@ -15,18 +15,17 @@
 
                 <ul class="list-unstyled footer-links mt-5">
                     <li class="mb-3"><a href="<?php echo site_url(); ?>/privacy-notice-el-toma-mas/"
-                            class="text-decoration-none fw-bold" style="letter-spacing: 0.5px;">Aviso de Privacidad</a>
+                            class="text-decoration-none fw-bold" style="letter-spacing: 0.5px;">Privacy Notice</a>
                     </li>
                     <li class="mb-3"><a href="<?php echo site_url(); ?>/terms-and-conditions-el-toma-mas/"
-                            class="text-decoration-none fw-bold" style="letter-spacing: 0.5px;">Términos y
-                            Condiciones</a>
+                            class="text-decoration-none fw-bold" style="letter-spacing: 0.5px;">Terms and
+                            Conditions</a>
                     </li>
-                    <li class="mb-3"><a href="<?php echo site_url(); ?>/privacy-notice-el-toma-mas/"
-                            class="text-decoration-none fw-bold" style="letter-spacing: 0.5px;">Política de
-                            Reembolsos</a>
+                    <li class="mb-3"><a href="<?php echo site_url(); ?>/refund-policy-el-toma-mas/"
+                            class="text-decoration-none fw-bold" style="letter-spacing: 0.5px;">Refund Policy</a>
                     </li>
-                    <li class="mb-3"><a href="<?php echo site_url(); ?>/cookie-policy-el-toma-mas/"
-                            class="text-decoration-none fw-bold" style="letter-spacing: 0.5px;">Política de Cookies</a>
+                    <li class="mb-3"><a href="<?php echo site_url(); ?>/cookie-policy-el-tomamas/"
+                            class="text-decoration-none fw-bold" style="letter-spacing: 0.5px;">Cookie Policy</a>
                     </li>
                 </ul>
             </div>

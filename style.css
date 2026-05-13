@@ -314,6 +314,7 @@ img.img-fluid {
   background: #1143A3;
   background: radial-gradient(circle, rgba(17, 67, 163, 1) 0%, rgba(15, 39, 84, 1) 100%);
   overflow: hidden;
+  height: 800px;
 }
 
 .our-flavors .col-12.text-center {
@@ -526,7 +527,7 @@ img.img-fluid {
 .menu-selector .menu-item span {
   position: relative;
   bottom: 0px;
-
+  left: -10px;
 }
 
 
@@ -656,6 +657,7 @@ img.img-fluid {
   display: inline;
   bottom: 56%;
   position: absolute;
+  display: none !important;
 }
 
 a,
