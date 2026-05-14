@@ -203,16 +203,18 @@ document.addEventListener("DOMContentLoaded", () => {
     const landscapeImages = [];
     const portraitImages = [];
 
-    for (let i = 0; i < LANDSCAPE_FRAME_COUNT; i++) {
-        const img = new Image();
-        img.src = frameSrc(i, true);
-        landscapeImages.push(img);
-    }
-    for (let i = 0; i < PORTRAIT_FRAME_COUNT; i++) {
-        const img = new Image();
-        img.src = frameSrc(i, false);
-        portraitImages.push(img);
-    }
+    if (landscapeImages)
+        for (let i = 0; i < LANDSCAPE_FRAME_COUNT; i++) {
+            const img = new Image();
+            img.src = frameSrc(i, true);
+            landscapeImages.push(img);
+        }
+    if (portraitImages)
+        for (let i = 0; i < PORTRAIT_FRAME_COUNT; i++) {
+            const img = new Image();
+            img.src = frameSrc(i, false);
+            portraitImages.push(img);
+        }
 
     // Track which set is active
     const orientationMql = window.matchMedia("(orientation: landscape)");
@@ -298,23 +300,23 @@ document.addEventListener("DOMContentLoaded", () => {
         // Create overlay container dynamically
         const overlay = document.createElement('div');
         overlay.classList.add('geom-overlay');
-        
+
         const circle1 = document.createElement('div');
         circle1.classList.add('geom-shape', 'circle-1');
-        
+
         const circle2 = document.createElement('div');
         circle2.classList.add('geom-shape', 'circle-2');
-        
+
         const rect1 = document.createElement('div');
         rect1.classList.add('geom-shape', 'rect-1');
-        
+
         overlay.appendChild(circle1);
         overlay.appendChild(circle2);
         overlay.appendChild(rect1);
         wrapper.appendChild(overlay);
 
         const img = wrapper.querySelector('img');
-        
+
         // Initial state
         gsap.set(circle1, { xPercent: -50, yPercent: -50, scale: 0, opacity: 0 });
         gsap.set(circle2, { xPercent: -50, yPercent: -50, scale: 0, opacity: 0 });
@@ -322,13 +324,13 @@ document.addEventListener("DOMContentLoaded", () => {
         if (img) gsap.set(img, { scale: 1 });
 
         const hoverTl = gsap.timeline({ paused: true });
-        
+
         if (img) {
             hoverTl.to(img, { scale: 1.1, duration: 0.6, ease: "power2.out" }, 0);
         }
         hoverTl.to(circle1, { scale: 1, opacity: 1, duration: 0.5, ease: "power2.out" }, 0)
-               .to(circle2, { scale: 1, opacity: 1, duration: 0.5, ease: "power2.out" }, 0.1)
-               .to(rect1, { scale: 1, opacity: 1, rotation: 0, duration: 0.5, ease: "back.out(1.5)" }, 0.2);
+            .to(circle2, { scale: 1, opacity: 1, duration: 0.5, ease: "power2.out" }, 0.1)
+            .to(rect1, { scale: 1, opacity: 1, rotation: 0, duration: 0.5, ease: "back.out(1.5)" }, 0.2);
 
         wrapper.addEventListener('mouseenter', () => hoverTl.play());
         wrapper.addEventListener('mouseleave', () => hoverTl.reverse());
